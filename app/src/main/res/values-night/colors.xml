@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="np_bg">#0D1117</color>
+    <color name="np_surface">#161B22</color>
+    <color name="np_bar">#4F44366C</color>
+    <color name="np_nav">#161B22</color>
+    <color name="np_border">#30363D</color>
+    <color name="np_text">#C9D1D9</color>
+    <color name="np_text_strong">#FFFFFF</color>
+    <color name="np_muted">#8B949E</color>
+    <color name="np_icon">#C9D1D9</color>
+    <color name="np_accent">#AF89D8</color>
+    <color name="np_on_accent">#0D1117</color>
+    <color name="np_accent_tint">#1FBE94FF</color>
+    <color name="np_accent_soft">#47AF89D8</color>
+    <color name="np_danger">#FF7B72</color>
+    <color name="np_dot">#484F58</color>
+    <color name="np_scroll">#60FFFFFF</color>
+    <color name="np_panel">#4F44366C</color>
+
+    <!-- TXT Icon Colors (Dark) -->
+    <color name="txt_icon_bg">#2D1F3F</color>
+    <color name="txt_icon_stroke">#AF89D8</color>
+    <color name="txt_icon_fold">#4A3266</color>
+
+    <color name="ed_bg">#0D1117</color>
+    <color name="ed_text">#FFFFFF</color>
+    <color name="ed_keyword">#FF7B72</color>
+    <color name="ed_ident">#DF8EFF</color>
+    <color name="ed_literal">#A5D6FF</color>
+    <color name="ed_comment">#8B949E</color>
+    <color name="ed_var">#79C0FF</color>
+    <color name="ed_annotation">#D2A8FF</color>
+    <color name="ed_linenum">#484F58</color>
+    <color name="ed_curline">#161B22</color>
+    <color name="ed_select">#264F78</color>
+    <color name="ed_caret">#FFFFFF</color>
+
+    <color name="term_bg">#0A0E14</color>
+    <color name="term_header">#161B22</color>
+    <color name="term_text">#E6EDF3</color>
+    <color name="term_muted">#8B949E</color>
+    <color name="term_system">#AF89D8</color>
+    <color name="term_error">#FF7B72</color>
+    <color name="term_success">#3FB950</color>
+    <color name="term_chip">#21262D</color>
+
+    <bool name="np_light_bars">false</bool>
+</resources>

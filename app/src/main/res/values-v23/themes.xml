@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.NPJAVA" parent="Base.Theme.NPJAVA">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">@bool/np_light_bars</item>
+    </style>
+
+    <style name="Theme.NPJAVA.Splash" parent="Theme.NPJAVA">
+        <item name="android:windowBackground">@color/np_bg</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Document background -->
+    <path
+        android:fillColor="@color/txt_icon_bg"
+        android:strokeColor="@color/txt_icon_stroke"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M10,3 L28,3 L39,14 L39,42 Q39,45 36,45 L10,45 Q7,45 7,42 L7,6 Q7,3 10,3 Z"/>
+
+    <!-- Folded corner -->
+    <path
+        android:fillColor="@color/txt_icon_fold"
+        android:pathData="M28,3 L28,12 Q28,15 31,15 L39,15 Z"/>
+
+    <!-- Fold outline -->
+    <path
+        android:fillColor="@color/txt_icon_stroke"
+        android:pathData="M28,3 L28,12 Q28,15 31,15 L39,15 L36,13 L31,13 Q30,13 30,12 L30,5 Z"/>
+
+    <!-- Text lines -->
+    <path
+        android:fillColor="@color/txt_icon_stroke"
+        android:pathData="M13,21 L33,21 L33,23 L13,23 Z"/>
+
+    <path
+        android:fillColor="@color/txt_icon_stroke"
+        android:pathData="M13,27 L33,27 L33,29 L13,29 Z"/>
+
+    <path
+        android:fillColor="@color/txt_icon_stroke"
+        android:pathData="M13,33 L29,33 L29,35 L13,35 Z"/>
+
+</vector>

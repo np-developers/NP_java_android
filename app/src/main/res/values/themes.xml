@@ -1,0 +1,53 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NPJAVA" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/np_accent</item>
+        <item name="colorSecondary">@color/np_accent</item>
+        <item name="colorSurface">@color/np_surface</item>
+        <item name="colorOnSurface">@color/np_text_strong</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">@bool/np_light_bars</item>
+        <item name="android:windowBackground">@color/np_bg</item>
+        <item name="colorControlActivated">@color/np_accent</item>
+        <item name="android:textColorPrimary">@color/np_text_strong</item>
+        <item name="android:textColorHint">@color/np_muted</item>
+    </style>
+    <style name="Theme.NPJAVA" parent="Base.Theme.NPJAVA" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/np_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.NPJAVA</item>
+    </style>
+
+    <style name="Theme.NPJAVA.Splash" parent="Theme.NPJAVA">
+        <item name="android:windowBackground">@color/np_bg</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Theme.NPJAVA.Terminal" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/term_bg</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="colorControlActivated">@color/term_system</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+
+    <!-- Dialogs of the Database Manager (card is drawn in code, window itself is transparent) -->
+    <style name="Theme.NPJAVA.DbDialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="colorControlActivated">@color/np_accent</item>
+        <item name="android:textColorPrimary">@color/np_text_strong</item>
+        <item name="android:textColorHint">@color/np_muted</item>
+    </style>
+
+    <style name="CircleImage">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ===== LIGHT theme ===== -->
+    <color name="np_bg">#F6F8FA</color>
+    <color name="np_surface">#FFFFFF</color>
+    <color name="np_bar">#EEE6FA</color>
+    <color name="np_nav">#FFFFFF</color>
+    <color name="np_border">#D0D7DE</color>
+    <color name="np_text">#24292F</color>
+    <color name="np_text_strong">#1F2328</color>
+    <color name="np_muted">#656D76</color>
+    <color name="np_icon">#424A53</color>
+    <color name="np_accent">#7C4DBA</color>
+    <color name="np_on_accent">#FFFFFF</color>
+    <color name="np_accent_tint">#1F7C4DBA</color>
+    <color name="np_accent_soft">#337C4DBA</color>
+    <color name="np_danger">#CF222E</color>
+    <color name="np_dot">#AFB8C1</color>
+    <color name="np_scroll">#66000000</color>
+    <color name="np_panel">#E3D6F5</color>
+
+    <!-- TXT Icon Colors (Light) -->
+    <color name="txt_icon_bg">#F3E8FF</color>
+    <color name="txt_icon_stroke">#7C4DBA</color>
+    <color name="txt_icon_fold">#D8B4FE</color>
+
+    <!-- Editor -->
+    <color name="ed_bg">#FFFFFF</color>
+    <color name="ed_text">#1F2328</color>
+    <color name="ed_keyword">#CF222E</color>
+    <color name="ed_ident">#8250DF</color>
+    <color name="ed_literal">#0A3069</color>
+    <color name="ed_comment">#6E7781</color>
+    <color name="ed_var">#0550AE</color>
+    <color name="ed_annotation">#953800</color>
+    <color name="ed_linenum">#8C959F</color>
+    <color name="ed_curline">#F6F8FA</color>
+    <color name="ed_select">#B6D6FD</color>
+    <color name="ed_caret">#7C4DBA</color>
+
+    <!-- Terminal -->
+    <color name="term_bg">#FFFFFF</color>
+    <color name="term_header">#F6F8FA</color>
+    <color name="term_text">#1F2328</color>
+    <color name="term_muted">#6E7781</color>
+    <color name="term_system">#7C4DBA</color>
+    <color name="term_error">#CF222E</color>
+    <color name="term_success">#1A7F37</color>
+    <color name="term_chip">#EAEEF2</color>
+
+    <!-- Legacy aliases -->
+    <color name="bg_dark">@color/np_bar</color>
+    <color name="nav_color">@color/np_nav</color>
+    <color name="main_bg">@color/np_bg</color>
+    <color name="text_color">@color/np_text_strong</color>
+    <color name="toolbar_bg">@color/np_bar</color>
+
+    <bool name="np_light_bars">true</bool>
+</resources>

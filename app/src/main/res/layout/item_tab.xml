@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tabRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    android:background="@drawable/bg_tab_inactive"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="12dp"
+    android:paddingEnd="4dp"
+    android:paddingVertical="4dp">
+
+    <TextView
+        android:id="@+id/tvTabName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Main.java"
+        android:layout_marginBottom="2dp"
+        android:textStyle="bold"
+        android:textColor="@color/np_accent"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:id="@+id/btnRemoveTab"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="8dp"
+        android:src="@drawable/ic_close"
+        android:background="@drawable/bg_plus_button"
+        android:padding="3dp"
+        android:backgroundTint="@color/np_accent_soft"
+        app:tint="@color/np_accent"
+        android:contentDescription="Close Tab"
+        xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+</LinearLayout>

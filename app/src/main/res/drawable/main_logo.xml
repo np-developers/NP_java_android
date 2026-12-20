@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+
+    <!-- Black Background (Optional: Hata dein agar transparent icon chahiye) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M0,0h1024v1024h-1024z" />
+
+    <!-- Red Steam - Left Flame -->
+    <path
+        android:fillColor="#EB2924"
+        android:pathData="M 498,482
+                          C 464,458 450,432 456,400
+                          C 462,368 494,348 522,318
+                          C 548,290 554,264 538,238
+                          C 544,258 534,282 504,310
+                          C 472,340 434,364 430,404
+                          C 426,438 456,464 498,482 Z" />
+
+    <!-- Red Steam - Right Flame -->
+    <path
+        android:fillColor="#EB2924"
+        android:pathData="M 520,486
+                          C 554,462 560,432 544,404
+                          C 528,378 538,354 592,324
+                          C 544,340 500,368 508,408
+                          C 514,436 534,456 520,486 Z" />
+
+    <!-- Blue Cup Top Rim Crescent -->
+    <path
+        android:fillColor="#2172DF"
+        android:pathData="M 454,475
+                          C 406,480 390,492 390,502
+                          C 390,522 440,535 500,535
+                          C 560,535 610,522 610,502
+                          C 610,492 594,480 546,475
+                          C 572,482 586,490 586,498
+                          C 586,509 548,517 500,517
+                          C 452,517 414,509 414,498
+                          C 414,490 428,482 454,475 Z" />
+
+    <!-- Blue Cup Body Outline (U-Shape) -->
+    <path
+        android:fillColor="#2172DF"
+        android:pathData="M 390,518
+                          C 395,585 426,658 500,658
+                          C 574,658 605,585 610,518
+                          L 596,527
+                          C 590,582 564,644 500,644
+                          C 436,644 410,582 404,527 Z" />
+
+    <!-- Blue Cup Right Handle -->
+    <path
+        android:fillColor="#2172DF"
+        android:pathData="M 615,512
+                          C 642,488 676,498 676,528
+                          C 676,562 640,590 598,598
+                          C 630,584 652,556 652,528
+                          C 652,510 632,504 615,518 Z" />
+
+    <!-- Center 'N' Letter (Slightly Smaller & Centered) -->
+    <path
+        android:fillColor="#2172DF"
+        android:pathData="M 446,549
+                          L 463,549
+                          L 486,588
+                          L 486,549
+                          L 501,549
+                          L 501,611
+                          L 484,611
+                          L 461,572
+                          L 461,611
+                          L 446,611 Z" />
+
+    <!-- Center 'P' Letter (Slightly Smaller & Centered) -->
+    <path
+        android:fillType="evenOdd"
+        android:fillColor="#2172DF"
+        android:pathData="M 510,549
+                          L 541,549
+                          C 555,549 564,557 564,570
+                          C 564,583 555,590 541,590
+                          L 525,590
+                          L 525,611
+                          L 510,611 Z
+                          M 525,561
+                          L 525,578
+                          L 539,578
+                          C 546,578 550,575 550,570
+                          C 550,565 546,561 539,561 Z" />
+
+    <!-- Blue Saucer - Upper Ring -->
+    <path
+        android:fillColor="#2172DF"
+        android:pathData="M 412,626
+                          C 356,635 344,648 344,658
+                          C 344,678 418,692 508,692
+                          C 592,692 645,676 645,656
+                          C 645,647 634,638 614,632
+                          C 626,638 630,644 630,650
+                          C 630,664 576,675 508,675
+                          C 430,675 374,663 374,649
+                          C 374,641 386,633 412,626 Z" />
+
+    <!-- Blue Saucer - Lower Crescent Swoop -->
+    <path
+        android:fillColor="#2172DF"
+        android:pathData="M 398,696
+                          C 452,714 548,714 612,696
+                          C 646,686 662,670 662,656
+                          C 652,668 630,680 598,688
+                          C 540,702 456,702 398,696 Z" />
+
+</vector>
